@@ -18,13 +18,13 @@
             .lazy = true,
         },
         .zglfw = .{
-            .url = "git+https://github.com/zig-gamedev/zglfw#2450fe3c4140091287c79cb41e4a8020af73d896",
-            .hash = "zglfw-0.10.0-dev-zgVDNHC7IQAbvGj5whD2Cp5TMmo5G2C9gNYaF-y-EDZ3",
+            .url = "https://github.com/zig-gamedev/zglfw/archive/09da5a3e4b4a7837a3b68a709786c3dd96f92005.tar.gz",
+            .hash = "zglfw-0.10.0-dev-zgVDNKO8IQAbkQrglgCNknVxpoBaT_vIk3j6UQw4m2es",
             .lazy = true,
         },
         .zgpu = .{
-            .url = "https://github.com/zig-gamedev/zgpu/archive/e6d8103b3c34ce1d6aab4db86dedf9ac889b4e67.tar.gz",
-            .hash = "zgpu-0.12.0-dev-nqFT5DSoCACIu3-Gnwlg3Gv1if5vU5RBhpk8o6r6-vqk",
+            .url = "https://github.com/bacher/zgpu/archive/61fb7c2a894dbc2a285512c1b0d40deabec4827b.tar.gz",
+            .hash = "zgpu-0.12.0-dev-nqFT5PyuCAALtEEo5moEeH_ymxNgVLJ0G9PAdmCuGe0Y",
             .lazy = true,
         },
         .zsdl = .{
